@@ -1,3 +1,6 @@
+
+***
+This is a very primitive project management system, which we will use to track progress...
 ### Vision ###
 To Do:
 * Obtain video feed
