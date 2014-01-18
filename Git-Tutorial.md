@@ -4,6 +4,8 @@
 
 **Github** is the web-based hosting service, which uses the Git system. 
 
+This is the official git tutorial: [http://git-scm.com/docs/gittutorial](http://git-scm.com/docs/gittutorial). This is probably a bit clearer than what I wrote up, but please read mine as well, as there are a few things specific to our project here.
+
 The idea behind Git is simple - keeping your files safe, while allowing collaboration with others. All of the code you write will be available to the rest of the team. 
 
 ## Setting up Git
