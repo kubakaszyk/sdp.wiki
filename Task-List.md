@@ -1,9 +1,8 @@
-
 ***
 This is a very primitive project management system, which we will use to track progress...
 ### Vision ###
 To Do:
-* Obtain video feed
+* Obtain video feed - Kuba Kaszyk
 * Detect boundaries
 * Detect robots
 * Detect ball
