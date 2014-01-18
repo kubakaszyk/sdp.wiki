@@ -2,7 +2,7 @@
 This is a very primitive project management system, which we will use to track progress...
 ### Vision ###
 To Do:
-* Obtain video feed - Kuba Kaszyk
+* Obtain video feed - _Kuba Kaszyk_
 * Detect boundaries
 * Detect robots
 * Detect ball
