@@ -22,7 +22,7 @@ Completed:
 
 ### Communications ###
 To Do: 
-* Establish connection between robots and computer
+* Establish connection between robots and computer - **Andrew Leith**
 * Send coordinates of ball to robot
 
 Completed:
