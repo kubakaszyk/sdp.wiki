@@ -1,8 +1,10 @@
 ***
 This is a very primitive project management system, which we will use to track progress...
+Please make your name bold next to the task you are currently working on, and italicized next to tasks that you have worked on previously.
+
 ### Vision ###
 To Do:
-* Obtain video feed - _Kuba Kaszyk_
+* Obtain video feed - **Kuba Kaszyk**
 * Detect boundaries
 * Detect robots
 * Detect ball
