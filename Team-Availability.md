@@ -14,4 +14,5 @@
 Can everybody fill the table with their availability as well as the directory below with their name abbreviation and contact details.
 
 AT: Aristeidis Tsialos  email: a.tsialos@gmail.com phone: 07455886661 
+
 KK: Kuba Kaszyk email: kubakaszyk@gmail.com phone: 07427675886
