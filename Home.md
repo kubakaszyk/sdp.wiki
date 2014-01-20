@@ -6,6 +6,6 @@ This Wiki will hold information about our project, including task lists, tutoria
 
 [Git Tutorial](https://github.com/kubakaszyk/sdp/wiki/Git-Tutorial)
 
-[Team Availability Table](https://github.com/kubakaszyk/sdp.wiki.git)
+[Team Availability Table](https://github.com/kubakaszyk/sdp/wiki/Team-Availability)
 
-[Proposed High Level Structure](https://github.com/kubakaszyk/sdp.wiki.git)
+[Proposed High Level Structure](https://github.com/kubakaszyk/sdp/wiki/High-Level-Structure)
