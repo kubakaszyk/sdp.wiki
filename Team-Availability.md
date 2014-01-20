@@ -8,7 +8,7 @@
 2 pm  | |AT |AT | | |AT KK|
 3 pm  | |AT |AT KK(?)| | |AT KK|
 4 pm  | |AT |AT KK(?)| | |AT KK|
-5 pm  | |AT |AT |AT KK(?)|AT |AT KK| 
+5 pm  | |AT |AT KK(?)|AT |AT |AT KK| 
 6+ pm | |AT KK | KK |AT KK |AT KK|AT KK| KK
 
 Can everybody fill the table with their availability as well as the directory below with their name abbreviation and contact details.
