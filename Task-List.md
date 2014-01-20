@@ -3,39 +3,38 @@ This is a very primitive project management system, which we will use to track p
 Please make your name bold next to the task you are currently working on, and italicized next to tasks that you have worked on previously.
 
 ### Vision ###
+Team: Peter, Patricia
 To Do:
-* Obtain video feed - **Kuba Kaszyk**
+* Obtain video feed - 22.01 - **Kuba Kaszyk**
 * Detect boundaries
 * Detect robots
 * Detect ball
 
 Completed: 
 
-### Mechanics ###
+### Mechanics ### 
+Team: Nur, Peak
 To Do:
-* Decide/build wheels for attacker
-* Decide/build leg for attacker
-* Decide/build wheels for defender
-* Decide/build leg for defender
+* Strategies/Build (Wheels, Leg) for attacker - 24.01
+* Strategies/Build (Wheels, Leg) for defender - 24.01
+* Research different parts that would fit into our budget - 24.01
 
 Completed:
 
-### Communications ###
+### Robot Programming & Communications ###
+Team: Andy, Egidijus, Roy
 To Do: 
-* Establish connection between robots and computer - **Andrew Leith**
+* Establish connection between robots and computer - 24.01 - **Andrew Leith**
 * Send coordinates of ball to robot
-
-Completed:
-
-### Robot Programming ###
-To Do:
-* Follow boundaries
+* Follow boundaries (currently using light sensor) - 24.01
 * Kick ball
 
 Completed: 
 
 ### AI/Computation ###
+Team: Aris, Kuba
 To Do:
+* Set up Eclipse project, decide package structure, modularization - 24.01
 * Image processing of video feed
 * Advanced decision making for Defender
 * Advanced decision making for Attacker
