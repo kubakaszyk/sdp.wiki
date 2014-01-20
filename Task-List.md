@@ -15,6 +15,7 @@ Completed:
 ### Mechanics ### 
 Team: Nur, Peak
 To Do:
+* Mount Light Sensor - 24.01
 * Strategies/Build (Wheels, Leg) for attacker - 24.01
 * Strategies/Build (Wheels, Leg) for defender - 24.01
 * Research different parts that would fit into our budget - 24.01
