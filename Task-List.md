@@ -23,7 +23,7 @@ To Do:
 Completed:
 
 ### Robot Programming & Communications ###
-Team: Andy, Egidijus, Roy
+Team: Andy, Egidijus
 To Do: 
 * Establish connection between robots and computer - 24.01 - **Andrew Leith**
 * Send coordinates of ball to robot
@@ -33,7 +33,7 @@ To Do:
 Completed: 
 
 ### AI/Computation ###
-Team: Aris, Kuba
+Team: Aris, Roy, Kuba
 To Do:
 * Set up Eclipse project, decide package structure, modularization - 24.01
 * Image processing of video feed
