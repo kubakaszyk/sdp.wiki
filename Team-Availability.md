@@ -1,14 +1,14 @@
       |Monday | Tuesday | Wednesday | Thursday	| Friday | Saturday | Sunday
 ------|-------|---------|-----------|----------|--------|----------|--------    
 09 am | | | | | | KK|
-10 am | | |AT | | |AT KK|   
-11 am | |AT |AT | |AT |AT KK|   
-12 pm | |AT |AT |AT |AT |AT KK|
+10 am | | |AT | | |AT KK NA|   
+11 am | |AT |AT | |AT |AT KK NA|   
+12 pm | |AT |AT |AT |AT |AT KK NA|
 1 pm  | |AT |AT |AT |AT |AT KK|
-2 pm  | |AT |AT | | |AT KK|
-3 pm  | |AT |AT KK(?)| | |AT KK|
-4 pm  | |AT |AT KK(?)| | |AT KK|
-5 pm  | |AT |AT KK(?)|AT |AT |AT KK| 
+2 pm  | |AT |AT | | |AT KK NA|
+3 pm  | |AT |AT KK(?)| | |AT KK NA|
+4 pm  | |AT |AT KK(?)| | |AT KK NA|
+5 pm  | |AT |AT KK(?)|AT |AT |AT KK NA| 
 6+ pm | |AT KK | KK |AT KK |AT KK|AT KK| KK
 
 Can everybody fill the table with their availability as well as the directory below with their name abbreviation and contact details.
