@@ -15,12 +15,13 @@ Completed:
 ### Mechanics ### 
 Team: Nur, Peak
 To Do:
-* Mount Light Sensor - 24.01
+* Mount Light Sensor - 24.01 - Done, Nur 21.01
 * Strategies/Build (Wheels, Leg) for attacker - 24.01
 * Strategies/Build (Wheels, Leg) for defender - 24.01
 * Research different parts that would fit into our budget - 24.01
 
 Completed:
+* Two lights sensors were mounted, with considerations of it giving some advantages at turns. It can be easily switched to one as well.
 
 ### Robot Programming & Communications ###
 Team: Andy, Egidijus
