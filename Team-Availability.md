@@ -6,9 +6,9 @@
 12 pm |PM |AT |AT PM|AT PM|AT PM|AT KK NA PM|
 1 pm  |PM |AT |AT PM|AT PM|AT PM|AT KK PM|
 2 pm  |PM |AT |AT PM| |PM |AT KK NA PM|
-3 pm  | |AT |AT KK(?) PM| |PM |AT KK NA PM|
-4 pm  | |AT |AT KK(?) PM| |PM |AT KK NA PM|
-5 pm  | |AT |AT KK(?) PM|AT |AT NA PM|AT KK NA PM| 
+3 pm  | |AT |AT KK(?) PM NA| |PM |AT KK NA PM|
+4 pm  | |AT |AT KK(?) PM NA| |PM |AT KK NA PM|
+5 pm  | |AT |AT KK(?) PM NA|AT |AT NA PM|AT KK NA PM| 
 6+ pm | |AT KK | KK PM|AT KK |AT KK NA PM|AT KK PM| KK
 
 Can everybody fill the table with their availability as well as the directory below with their name abbreviation and contact details.
