@@ -18,3 +18,5 @@ AT: Aristeidis Tsialos  email: a.tsialos@gmail.com phone: 07455886661
 KK: Kuba Kaszyk email: kubakaszyk@gmail.com phone: 07427675886
 
 PM: Peter Macgregor email: macgregor.pr@gmail.com phone: 07401636233
+
+NA: Nursultan Askarbekuly email:askarbek1991@gmail.com phone: 07411189689
