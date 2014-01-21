@@ -1,18 +1,20 @@
       |Monday | Tuesday | Wednesday | Thursday	| Friday | Saturday | Sunday
 ------|-------|---------|-----------|----------|--------|----------|--------    
-09 am | | | | | | KK|
-10 am | | |AT | | |AT KK NA|   
-11 am | |AT |AT | |AT |AT KK NA|   
-12 pm | |AT |AT |AT |AT |AT KK NA|
-1 pm  | |AT |AT |AT |AT |AT KK|
-2 pm  | |AT |AT | | |AT KK NA|
-3 pm  | |AT |AT KK(?)| | |AT KK NA|
-4 pm  | |AT |AT KK(?)| | |AT KK NA|
-5 pm  | |AT |AT KK(?)|AT |AT NA|AT KK NA| 
-6+ pm | |AT KK | KK |AT KK |AT KK NA|AT KK| KK
+09 am |PM |PM |PM |PM |PM |PM KK|
+10 am |PM | |AT PM|PM | |AT KK NA PM|   
+11 am | |AT PM |AT PM| |AT PM|AT KK NA PM|   
+12 pm |PM |AT |AT PM|AT PM|AT PM|AT KK NA PM|
+1 pm  |PM |AT |AT PM|AT PM|AT PM|AT KK PM|
+2 pm  |PM |AT |AT PM| |PM |AT KK NA PM|
+3 pm  | |AT |AT KK(?) PM| |PM |AT KK NA PM|
+4 pm  | |AT |AT KK(?) PM| |PM |AT KK NA PM|
+5 pm  | |AT |AT KK(?) PM|AT |AT NA PM|AT KK NA PM| 
+6+ pm | |AT KK | KK PM|AT KK |AT KK NA PM|AT KK PM| KK
 
 Can everybody fill the table with their availability as well as the directory below with their name abbreviation and contact details.
 
 AT: Aristeidis Tsialos  email: a.tsialos@gmail.com phone: 07455886661 
 
 KK: Kuba Kaszyk email: kubakaszyk@gmail.com phone: 07427675886
+
+PM: Peter Macgregor email: macgregor.pr@gmail.com phone: 07401636233
