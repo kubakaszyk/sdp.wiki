@@ -10,15 +10,11 @@ To Do:
 * Detect ball
 
 Completed: 
-* Obtain video feed - 22.01 - **Kuba Kaszyk**, **Peter Macgregor**, done: _Using OpenCV with Python_
+* Obtain video feed - 22.01 - **Kuba Kaszyk**, **Peter Macgregor**, **done**: _Using OpenCV 2.4.7 with Python_
 
 ### Mechanics ### 
 Team: Nur, Peak
 To Do:
-- Prepare attacker for the 1st milestone  - **Nursultan Askarbekuly**, **done**:
-_the main body with the light sensor, using bigger wheels to see what effect does it have_
-- Prepare defender for the 1st milestone - **Nursultan Askarbekuly**, **done**:
-_the main body with the light sensor, mostly following the instruction in the lego kit_
 - Prepare attacker for the 2nd milestone (kicker) - 25.01 - **Nursultan Askarbekuly**, **in process:**
 _would be good to have something like [this one](http://www.youtube.com/user/SDPGroup82011)_
 - Prepare defender for the 2nd milestone (kicker) - 25.01:
@@ -27,8 +23,10 @@ _something fairly simple can be done for it_
 _talked to Garry about a possibility of having holonomic wheels. Its approximate coast (for 4 wheels and required parts coming with them) is around £50. Also every wheel has to be independently driven, which make it a requirement to have a motor for each. Then the robot is to have at least 5 motors (another one is for the kicker), which causes some technical difficulties to it (we have only 3 sockets in nxt). overall it might be an option in future._
 
 Completed:
-* Prepare attacker for the 1st milestone
-* Prepare defender for the 1st milestone 
+- Prepare attacker for the 1st milestone  - **Nursultan Askarbekuly**, **done**:
+_the main body with the light sensor, using bigger wheels to see what effect does it have_
+- Prepare defender for the 1st milestone - **Nursultan Askarbekuly**, **done**:
+_the main body with the light sensor, mostly following the instruction in the lego kit_
 
 ### Robot Programming & Communications ###
 Team: Andy, Egidijus
