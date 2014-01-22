@@ -15,16 +15,16 @@ Completed:
 ### Mechanics ### 
 Team: Nur, Peak
 To Do:
-1) Prepare attacker for the 1st milestone  - **Nursultan Askarbekuly**, **done**:
-- the main body with the light sensor, using bigger wheels to see what effect does it have
-2) Prepare defender for the 1st milestone - **Nursultan Askarbekuly**, **done**:
-- the main body with the light sensor, mostly following the instruction in the lego kit
-3) Prepare attacker for the 2nd milestone (kicker) - 25.01 - **Nursultan Askarbekuly**, **in process:**
-- would be good to have something like [this one](http://www.youtube.com/user/SDPGroup82011)
-4) Prepare defender for the 2nd milestone (kicker) - 25.01:
-- something fairly simple can be done for it
-5) Research different parts that would fit into our budget - 24.01 - **Nursultan Askarbekuly**, **in process**:
-- talked to Garry about a possibility of having holonomic wheels. Its approximate coast (for 4 wheels and required parts coming with them) is around £50. Also every wheel has to be independently driven, which make it a requirement to have a motor for each. Then the robot is to have at least 5 motors (another one is for the kicker), which causes some technical difficulties to it (we have only 3 sockets in nxt). overall it might be an option in future.
+- Prepare attacker for the 1st milestone  - **Nursultan Askarbekuly**, **done**:
+_the main body with the light sensor, using bigger wheels to see what effect does it have_
+- Prepare defender for the 1st milestone - **Nursultan Askarbekuly**, **done**:
+_the main body with the light sensor, mostly following the instruction in the lego kit_
+- Prepare attacker for the 2nd milestone (kicker) - 25.01 - **Nursultan Askarbekuly**, **in process:**
+_would be good to have something like [this one](http://www.youtube.com/user/SDPGroup82011)_
+- Prepare defender for the 2nd milestone (kicker) - 25.01:
+_ something fairly simple can be done for it_
+- Research different parts that would fit into our budget - 24.01 - **Nursultan Askarbekuly**, **in process**:
+_talked to Garry about a possibility of having holonomic wheels. Its approximate coast (for 4 wheels and required parts coming with them) is around £50. Also every wheel has to be independently driven, which make it a requirement to have a motor for each. Then the robot is to have at least 5 motors (another one is for the kicker), which causes some technical difficulties to it (we have only 3 sockets in nxt). overall it might be an option in future._
 
 Completed:
 * Prepare attacker for the 1st milestone
