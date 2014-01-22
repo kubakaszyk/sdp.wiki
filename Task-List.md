@@ -5,12 +5,12 @@ Please make your name bold next to the task you are currently working on, and it
 ### Vision ###
 Team: Peter, Patricia
 To Do:
-* Obtain video feed - 22.01 - **Kuba Kaszyk**
 * Detect boundaries
 * Detect robots
 * Detect ball
 
 Completed: 
+* Obtain video feed - 22.01 - **Kuba Kaszyk**, **Peter Macgregor**
 
 ### Mechanics ### 
 Team: Nur, Peak
