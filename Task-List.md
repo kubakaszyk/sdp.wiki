@@ -10,7 +10,7 @@ To Do:
 * Detect ball
 
 Completed: 
-* Obtain video feed - 22.01 - **Kuba Kaszyk**, **Peter Macgregor**
+* Obtain video feed - 22.01 - **Kuba Kaszyk**, **Peter Macgregor**, done: _Using OpenCV with Python_
 
 ### Mechanics ### 
 Team: Nur, Peak
