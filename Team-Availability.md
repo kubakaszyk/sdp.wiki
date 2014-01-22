@@ -2,7 +2,7 @@
 ------|-------|---------|-----------|----------|--------|----------|--------    
 09 am |PM |PM |PM ZC|PM |PM ZC|PM KK|
 10 am |PM | ZC |AT PM ZC |PM | ZC|AT KK NA PM|   
-11 am | |AT PM ZC |AT PM ZC | ZC|AT PM|AT KK NA PM|   
+11 am | |AT PM ZC |AT PM ZC | |AT PM ZC|AT KK NA PM|   
 12 pm |PM |AT ZC |AT PM ZC |AT PM |AT PM ZC|AT KK NA PM|
 1 pm  |PM |AT ZC |AT PM |AT PM|AT PM ZC|AT KK PM|
 2 pm  |PM |AT |AT PM ZC| |PM ZC|AT KK NA PM|
