@@ -43,7 +43,7 @@ Completed:
 ### AI/Computation ###
 Team: Aris, Roy, Kuba
 To Do:
-* Set up Eclipse project, decide package structure, modularization - 24.01
+* Set up Eclipse project, decide package structure, modularization - 24.01 - **Kuba**
 * Image processing of video feed
 * Advanced decision making for Defender
 * Advanced decision making for Attacker
