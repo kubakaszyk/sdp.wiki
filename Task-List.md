@@ -22,7 +22,7 @@ _the main body with the light sensor, mostly following the instruction in the le
 - Prepare attacker for the 2nd milestone (kicker) - 25.01 - **Nursultan Askarbekuly**, **in process:**
 _would be good to have something like [this one](http://www.youtube.com/user/SDPGroup82011)_
 - Prepare defender for the 2nd milestone (kicker) - 25.01:
-_ something fairly simple can be done for it_
+_something fairly simple can be done for it_
 - Research different parts that would fit into our budget - 24.01 - **Nursultan Askarbekuly**, **in process**:
 _talked to Garry about a possibility of having holonomic wheels. Its approximate coast (for 4 wheels and required parts coming with them) is around £50. Also every wheel has to be independently driven, which make it a requirement to have a motor for each. Then the robot is to have at least 5 motors (another one is for the kicker), which causes some technical difficulties to it (we have only 3 sockets in nxt). overall it might be an option in future._
 
