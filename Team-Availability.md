@@ -1,6 +1,6 @@
       |Monday | Tuesday | Wednesday | Thursday	| Friday | Saturday | Sunday
 ------|-------|---------|-----------|----------|--------|----------|--------    
-09 am |PM |PM |PM ZC|PM |PM ZC|PM KK|
+09 am |PM AL  |PM AL    |PM ZC      |PM AL     |PM ZC   |PM KK     |
 10 am |PM | ZC |AT PM ZC |PM | ZC|AT KK NA PM|   
 11 am | |AT PM ZC |AT PM ZC | |AT PM ZC|AT KK NA PM|   
 12 pm |PM |AT ZC |AT PM ZC |AT PM |AT PM ZC|AT KK NA PM|
@@ -22,3 +22,5 @@ PM: Peter Macgregor email: macgregor.pr@gmail.com phone: 07401636233
 NA: Nursultan Askarbekuly email:askarbek1991@gmail.com phone: 07411189689
 
 ZC: Zhang Chen (Roy) email:chenzhang1229@gmail.com phone 07423727668
+
+AL: Andrew Leith email: a.d.leith@sms.ed.ac.uk phone: 07952662250
