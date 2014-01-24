@@ -47,3 +47,12 @@ To Do:
 * Advanced decision making for Attacker
 
 Completed: 
+
+###Milestone 1###
+
+**See wiki page for more details on progress**
+
+* Tracing boundaries - Completed **Roy , Peter**
+* Halting at starting - Completed **Aris, Andrew**
+* TODO: Smoother movement.
+* TODO: Constract the robot more compactly to improve accuracy at halting 
