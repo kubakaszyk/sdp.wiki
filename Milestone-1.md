@@ -4,8 +4,8 @@ Our robot traces boundaries correctly and no longer falls in the goal post regar
 
 The current files for Milestone one are:
 
-*AttackerMode
-*DefenderMode
+* AttackerMode
+* DefenderMode
 
 As we discussed we're using the same robot for both tasks.
 The files are identical with the exception of the value of the constant circumference. They in turn are modified versions of TwoSensors.
