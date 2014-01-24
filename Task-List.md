@@ -50,7 +50,7 @@ Completed:
 
 ###Milestone 1###
 
-**See wiki page for more details on progress**
+**See wiki page for more details on progress [here](https://github.com/kubakaszyk/sdp/wiki/Milestone-1)**
 
 * Tracing boundaries - Completed **Roy , Peter**
 * Halting at starting - Completed **Aris, Andrew**
