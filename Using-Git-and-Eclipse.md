@@ -1,0 +1,5 @@
+At the moment we have a lot of unnecessary files in our repository, mostly in the form of hidden folders such as **.classpath** and **.metadata**. These are files created by your eclipse workspace, and store information about paths to imported libraries, plug-ins, etc. This is unique to every computer/workspace, so not only does it store a lot of files in our repository, but it also makes it harder for all of us to use other people's code, as we have to go through setup each time we pull new code. 
+
+The way around this is to store your repository outside of the workspace. By doing so, you keep all of your local eclipse settings (hopefully). Then, when you want to work on the project, you simply import it into eclipse.
+
+This will only solve the issue of the .metadata folder, as the **.classpath** is stored within the project. A possible solution to this is to add **.classpath** to the **.gitignore** file.
