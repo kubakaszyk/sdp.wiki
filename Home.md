@@ -2,15 +2,28 @@ Welcome to the SDP Group 6 Wiki!
 
 This Wiki will hold information about our project, including task lists, tutorials, ideas, and pseudo-code/descriptions for algorithms.
 
-[Task List](https://github.com/kubakaszyk/sdp/wiki/Task-List)
+### Organisation
+
+***
+[Team Availability Table](https://github.com/kubakaszyk/sdp/wiki/Team-Availability)
+
+Timesheet is currently on Google Drive at [this](https://docs.google.com/spreadsheet/ccc?key=0Anc-lH6kH8o2dGVpWGswQ0pncEVlRkJvSUE5OHhMNGc&usp=sharing) location.
+
+### Getting Started
+
+***
 
 [Git Tutorial](https://github.com/kubakaszyk/sdp/wiki/Git-Tutorial)
 
 [Setup](https://github.com/kubakaszyk/sdp/wiki/Setup)
 
-[Team Availability Table](https://github.com/kubakaszyk/sdp/wiki/Team-Availability)
+
+### Design/Progress
+
+***
+
+[Task List](https://github.com/kubakaszyk/sdp/wiki/Task-List)
 
 [Proposed High Level Structure](https://github.com/kubakaszyk/sdp/wiki/High-Level-Structure)
 
 [Milestone 1](https://github.com/kubakaszyk/sdp/wiki/Milestone-1)
-
