@@ -17,7 +17,7 @@ Timesheet is currently on Google Drive at [this](https://docs.google.com/spreads
 
 [Git Tutorial](https://github.com/kubakaszyk/sdp/wiki/Git-Tutorial)
 
-[Using Git and Eclipse]()
+[Using Git and Eclipse](https://github.com/kubakaszyk/sdp/wiki/Using-Git-and-Eclipse)
 
 [Setup](https://github.com/kubakaszyk/sdp/wiki/Setup)
 
