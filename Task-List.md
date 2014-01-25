@@ -10,7 +10,7 @@ To Do:
 * Detect ball
 
 Completed: 
-* Obtain video feed - 22.01 - **Kuba Kaszyk**, **Peter Macgregor**, **done**: _Using OpenCV 2.4.7 with Python_
+* Obtain video feed - 22.01 - **Kuba Kaszyk**, **Peter Macgregor**, **done**: _Using OpenCV 2.4.7 with Python_ also loaded with v4l4j (Java), will explore the benefits of each
 
 ### Mechanics ### 
 Team: Nur, Peak
