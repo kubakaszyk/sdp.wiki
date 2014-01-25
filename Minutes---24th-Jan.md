@@ -1,5 +1,3 @@
-# SDP Meeting Fri 24th Jan
-
 ## Milestone 1
 Robot runs the boundaries, but needs to stop after one loop - hopefully will be solved by the end of the weekend. Movement is still jerky - ultimately we'll want to use the Pilot class although this is not necessary for the first milestone.
 
