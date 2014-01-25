@@ -6,7 +6,7 @@ This Wiki will hold information about our project, including task lists, tutoria
 
 [Git Tutorial](https://github.com/kubakaszyk/sdp/wiki/Git-Tutorial)
 
-[Setup]()
+[Setup](https://github.com/kubakaszyk/sdp/wiki/Setup)
 
 [Team Availability Table](https://github.com/kubakaszyk/sdp/wiki/Team-Availability)
 
