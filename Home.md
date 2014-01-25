@@ -7,6 +7,8 @@ This Wiki will hold information about our project, including task lists, tutoria
 ***
 [Team Availability Table](https://github.com/kubakaszyk/sdp/wiki/Team-Availability)
 
+[Team Meeting Minutes](https://github.com/kubakaszyk/sdp/wiki/Team-Meeting-Minutes)
+
 Timesheet is currently on Google Drive at [this](https://docs.google.com/spreadsheet/ccc?key=0Anc-lH6kH8o2dGVpWGswQ0pncEVlRkJvSUE5OHhMNGc&usp=sharing) location.
 
 ### Getting Started
