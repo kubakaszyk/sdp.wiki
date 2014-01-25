@@ -12,15 +12,13 @@ We need vision - tracking ball, robots and boundaries.
 We need communications - bluetooth.
 We need a kicker design.
 We need an attacking and defending robot.
+We need to start thinking about the next milestone - kicking the ball. This will require setting up communications and vision. Kicking the ball fast might be important ultimately since the goal is quite small in relation to the robots themselves.
 
 ## Vision
 
 We need to get working on vision - a discrete world split into squares the size of the ball should suffice. We'll need to look into vision libraries so that we're not coding inefficiently.
 
 Look into GUI for selecting initial positions of robots and balls.
-
-## Milestone 2
-We need to start thinking about the next milestone - kicking the ball. This will require setting up communications and vision. Kicking the ball fast might be important ultimately since the goal is quite small in relation to the robots themselves.
 
 We should all get keys so that people don't get stuck with no robot!
 
