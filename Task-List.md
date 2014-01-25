@@ -41,13 +41,12 @@ Completed:
 ### AI/Computation ###
 Team: Aris, Roy, Kuba
 To Do:
-* Set up Eclipse project, decide package structure, modularization - 24.01 - **Kuba Kaszyk**
 * Image processing of video feed
 * Advanced decision making for Defender
 * Advanced decision making for Attacker
 
 Completed: 
-
+* Set up Eclipse project, decide package structure, modularization - 24.01 - **Kuba Kaszyk**
 ###Milestone 1###
 
 **See wiki page for more details on progress [here](https://github.com/kubakaszyk/sdp/wiki/Milestone-1)**
