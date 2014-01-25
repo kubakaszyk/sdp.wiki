@@ -26,12 +26,17 @@ We should all get keys so that people don't get stuck with no robot!
 
 ## Tasks
 Two robots built with kicker design (Milestone 2) - Nur & Peak
+
 Communications, world representation, movement (Milestone 2) - Roy, Andy, Aris, Egidijus
+
 Vision (Milestone 2) - Patricia, Pete, Kuba
 
 Aris in charge of AI
+
 Andy - programming, communications
+
 Nur - robot design
+
 Pete - vision
 
 Can we move the performance review to Wednesday after the milestone?
