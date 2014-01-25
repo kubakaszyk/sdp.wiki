@@ -13,6 +13,7 @@ Completed:
 * Obtain video feed - 22.01 - **Kuba Kaszyk**, **Peter Macgregor**, **done**: _Using OpenCV 2.4.7 with Python also loaded with v4l4j (Java), will explore the benefits of each_
 
 ### Mechanics ### 
+
 Team: Nur, Peak
 To Do:
 - Prepare attacker for the 2nd milestone (kicker) - 25.01 - **Nursultan Askarbekuly**, **in process:**
@@ -47,6 +48,7 @@ To Do:
 
 Completed: 
 * Set up Eclipse project, decide package structure, modularization - 24.01 - **Kuba Kaszyk**
+
 ###Milestone 1###
 
 **See wiki page for more details on progress [here](https://github.com/kubakaszyk/sdp/wiki/Milestone-1)**
