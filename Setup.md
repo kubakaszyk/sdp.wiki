@@ -1,1 +1,1 @@
-[Vision](https://github.com/kubakaszyk/sdp/wiki/Video-Feed)
+[Video Feed](https://github.com/kubakaszyk/sdp/wiki/Video-Feed)
