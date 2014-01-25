@@ -11,5 +11,5 @@ These are instructions on how to set up the video feed in Java using v4l4j. Note
 8. Select the class which you will be running the video feed from (as of now this is SimpleViewer.java).
 9. From the main task bar at the top, select _Run-> Run Configurations_. 
 10. Click **New** under the **Environment** tab.  
-11. Under **Name** enter _ LD_LIBRARY_PATH _.
+11. Under **Name** enter *LD_LIBRARY_PATH*.
 12. Under **Value** enter the relative path from the main directory of your project to the directory containing the **.so files**.
