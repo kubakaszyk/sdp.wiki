@@ -62,7 +62,7 @@ Completed:
 
 * Construct kicker
 * Recognize robot
-* Recognize ball - **Kuba **
+* Recognize ball - **Kuba**
 * Create abstract representation of world
 * Communicate between computer and robot
 * Compute coordinates of ball in relation to abstract world
