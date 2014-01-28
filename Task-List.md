@@ -7,7 +7,7 @@ Team: Peter, Patricia
 To Do:
 * Detect boundaries
 * Detect robots
-* Detect ball
+* Detect ball - **Kuba Kaszyk**
 
 Completed: 
 * Obtain video feed - 22.01 - **Kuba Kaszyk**, **Peter Macgregor**, **done**: _Using OpenCV 2.4.7 with Python also loaded with v4l4j (Java), will explore the benefits of each_
@@ -57,3 +57,15 @@ Completed:
 * Halting at starting - Completed **Aris, Andrew**
 * TODO: Smoother movement.
 * TODO: Constract the robot more compactly to improve accuracy at halting 
+
+###Milestone 2###
+
+* Construct kicker
+* Recognize robot
+* Recognize ball - **Kuba **
+* Create abstract representation of world
+* Communicate between computer and robot
+* Compute coordinates of ball in relation to abstract world
+* Compute coordinates of robot in relation to abstract world
+* Program robot to move towards ball
+* Program robot to kick ball (algorithms deciding best kick)
