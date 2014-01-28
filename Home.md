@@ -11,6 +11,8 @@ This Wiki will hold information about our project, including task lists, tutoria
 
 Timesheet is currently on Google Drive at [this](https://docs.google.com/spreadsheet/ccc?key=0Anc-lH6kH8o2dGVpWGswQ0pncEVlRkJvSUE5OHhMNGc&usp=sharing) location.
 
+[Further planning](https://github.com/kubakaszyk/sdp/wiki/Further-Planning)
+
 ### Getting Started
 
 ***
