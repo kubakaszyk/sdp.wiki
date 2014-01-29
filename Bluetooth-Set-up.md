@@ -1,4 +1,3 @@
-
 LEJOS How To Guide 2014
 
 New postby gde » Tue Jan 21, 2014 3:24 pm
@@ -16,7 +15,7 @@ Rename this folder bluetooth
 
 Open terminal on a DICE terminal
 
-Run: cp /usr/lib64/libbluetooth.so.3 ~/bluetooth/libbluetooth.so
+Run: cp /usr/lib64/libbluetooth.so.3.8.0 ~/bluetooth/libbluetooth.so
 this should copy the libbluetooth file into your new bluetooth file
 
 Run: gedit ~/.bashrc
