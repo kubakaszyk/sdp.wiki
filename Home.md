@@ -23,6 +23,8 @@ Timesheet is currently on Google Drive at [this](https://docs.google.com/spreads
 
 [Setup](https://github.com/kubakaszyk/sdp/wiki/Setup)
 
+[Introduction to Navigators and MoveController](https://github.com/kubakaszyk/sdp/wiki/Introduction-to-Navigators-and-MoveController)
+
 
 ### Design/Progress
 
