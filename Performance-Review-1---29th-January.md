@@ -19,20 +19,28 @@ From now on, tasks will be assigned to the team leaders to be distributed among 
 ## Tasks
 ### Engineering
 Build attacker and defender
+
 Design kickers for each one
+
 Check the specifications for the robots so we don't break any rules!
 
 ### Vision
 Track the Ball
+
 Track the Robots
+
 Recognise the pitch boundaries
 
 ### AI & Planning
 Build simulator
+
 Create a representation of the world
+
 Research various strategies
 
 ### Robot Programming
 Set up communication between computer and robot
+
 Implement the Pilot class
+
 Write software for Milestone 2
