@@ -61,6 +61,9 @@ Completed:
 ###Milestone 2###
 
 * Construct kicker
+* Program robot to kick ball
+
+###Other Tasks###
 * Recognize robot
 * Recognize ball - Completed **Kuba**
 * Create abstract representation of world
