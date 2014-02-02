@@ -25,6 +25,7 @@ Timesheet is currently on Google Drive at [this](https://docs.google.com/spreads
 
 [Introduction to Navigators and MoveController](https://github.com/kubakaszyk/sdp/wiki/Introduction-to-Navigators-and-MoveController)
 
+[Detailed size of the pitch] (https://github.com/kubakaszyk/sdp/wiki/detailed-size-of-the-pitch)
 
 ### Design/Progress
 
