@@ -36,4 +36,5 @@ Timesheet is currently on Google Drive at [this](https://docs.google.com/spreads
 [Proposed High Level Structure](https://github.com/kubakaszyk/sdp/wiki/High-Level-Structure)
 
 [Milestone 1](https://github.com/kubakaszyk/sdp/wiki/Milestone-1)
+
 [Milesteon 2](https://github.com/kubakaszyk/sdp/wiki/Milestone-2)
