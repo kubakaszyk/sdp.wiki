@@ -39,6 +39,8 @@ Finally, type _git push origin **remotebranch**_. Don't actually type **remotebr
 
 A branch is a copy of the repository, which can be local, remote, or usually both. The main branch is called **master**. **Never work directly in the master branch!** Each team/area will be working within a separate branch. For now there will be two branches - **vision** and **robot**. Each person will have to set up a new branch as well for themselves every time they want to start work on a new feature. For example, I am working on vision, so I will start within the vision branch. I want to add detection for the ball, so from the vision branch, I will create a new branch called balltracker. I will do this by typing _git checkout -b balltracker_. The _checkout_ command is used to switch branches. The _-b_ specifies that I am creating a new branch. You can switch between branches using _git checkout **branchname**_. All the code you push will be pushed to the remote branch, which will be created with the same name. This is what I mean by **remotebranch** in the above section.
 
+**Edit:** The first time you create a new branch do: *git push origin branchname* to push it to github.
+
 ## Merging branches
 
 Once you are satisfied with the code in your current branch, you can merge it with master. To do this, switch to the master branch, and pull the latest version to your current repository. Then type _git merge **branchname**_, where **branchname** is the name of the branch you were working on. This *should* automatically be pushed to the master branch in the remote repository. 
