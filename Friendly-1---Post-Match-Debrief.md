@@ -1,13 +1,13 @@
 Friendly 1 - Post Match Meeting
 
 In attendance:
-Alex Bordallo
-Andrew Leith
-Peter Macgregor
-Kuba Kaszyk
-Zhang Chen
-Peak Limpiti
-Egidijus Skinkys
+Alex Bordallo,
+Andrew Leith,
+Peter Macgregor,
+Kuba Kaszyk,
+Zhang Chen,
+Peak Limpiti,
+Egidijus Skinkys,
 Nur Askarbekuly
 
 -------------------------------------
