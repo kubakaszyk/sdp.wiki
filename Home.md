@@ -38,3 +38,5 @@ Timesheet is currently on Google Drive at [this](https://docs.google.com/spreads
 [Milestone 1](https://github.com/kubakaszyk/sdp/wiki/Milestone-1)
 
 [Milesteon 2](https://github.com/kubakaszyk/sdp/wiki/Milestone-2)
+
+[Friendly 1 De-brief](https://github.com/kubakaszyk/sdp/wiki/Friendly-1---Post-Match-Debrief)
