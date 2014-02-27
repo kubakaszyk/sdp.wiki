@@ -29,6 +29,8 @@ Timesheet is currently on Google Drive at [this](https://docs.google.com/spreads
 
 [Geometry Package Documentation] (https://github.com/kubakaszyk/sdp/wiki/Geometry-Documentation)
 
+[Setting Up Vision](https://github.com/kubakaszyk/sdp/wiki/Setting-Up-Vision)
+
 ### Design/Progress
 
 ***
