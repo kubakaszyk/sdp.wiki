@@ -29,3 +29,11 @@ Now, it's stopped detecting the edge, but it isn't getting the plates all that w
 ![](http://i.imgur.com/RBfW77e.png)
 
 ![](http://i.imgur.com/rscWY5L.png)
+
+3. Once the plates are being detected well, the rest is reasonably easy. Play around with the thresholds for blue and yellow to make sure they're detected. Vision only searches within the plate for blue and yellow pixels, so don't worry if it detects some of the pixels below the plate. I suggest using the 'hue' value to find blue and yellow.
+
+4. Next find the dots on the robots similarly to how you found blue and yellow. This time, use the 'value' slider to find the dot pixels. You can check 'show robot directions' to draw the vectors of where the robots are facing.
+
+5. Find the ball using red and green values.
+
+6. Finally, save your configuration by clicking 'Save thresholds' on the 'general settings' tab. Next time you run vision, it should remember your settings and be much faster to set up!
