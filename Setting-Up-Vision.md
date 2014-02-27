@@ -9,3 +9,7 @@ Before running vision, create a directory named 'constants' in the root director
 2. Next, we detect the plates on top of the robots. Go to the 'green plates' tab. This is the trickiest bit of vision. With no change to the thresholds, they will start like this:
 
 ![](http://i.imgur.com/9ZjZikn.png)
+
+Vision only searches for plate pixels within a certain distance of the plate pixels on the previous frame, which can make initial calibration a little bit difficult. Play with the thresholds to find the plates. Try increasing the minimum 'value' slider to just above 64 which gives me:
+
+![](http://i.imgur.com/ncEo4nQ.png)
