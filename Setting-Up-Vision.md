@@ -17,3 +17,15 @@ Vision only searches for plate pixels within a certain distance of the plate pix
 Then, increase the minimum 'saturation' slider to stop it detecting the white edges:
 
 ![](http://i.imgur.com/7v03TEB.png)
+
+Now just a bit more to get rid of that last bit on the left:
+
+![](http://i.imgur.com/0nBdiTm.png)
+
+![](http://i.imgur.com/jRCo6BZ.png)
+
+Now, it's stopped detecting the edge, but it isn't getting the plates all that well... So decrease the 'saturation' again to detect the plate better. Once it's latched onto the plate, you can make the thresholds more generous to detect the plates well:
+
+![](http://i.imgur.com/RBfW77e.png)
+
+![](http://i.imgur.com/rscWY5L.png)
