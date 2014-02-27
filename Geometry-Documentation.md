@@ -40,4 +40,30 @@ Take note of the fact that the vector object can essentially be used to define a
 
 ***
 
+Vectors can be constructed in two ways:
 
+**public Vector(Point tail , Point head)**
+Defines a vector by its origin and destination (tail and head in fig 2).
+
+**public Vector(Point origin, double length, double theta)**
+Defines a vector by its origin and polar coordinates, its length r and the angle it forms with the x'x axis theta (? in fig3).
+This constructor is particularly useful for constructing "step vectors", vectors of constant length along a specified direction (eg unit vectors).
+
+**public boolean isParallel (Vector v)**
+Is a predicate checking whether two vectors are parallel
+
+**public boolean isColinear (Vector v)**
+Is a predicate checking whether two vectors are on the same line.
+
+**public boolean sameSegment (Vector v)**
+Is a predicate checking whether two vectors define the same undirected line segment in 2D.
+
+**public double angleFrom (Vector v)**
+Is a method that calculates the angle between this vector and a vector v by rotating v in the positive direction until it's colinear with this vector.
+
+**public Point intersectLong(Vector long)**
+Given a perpendicular vector long this method returns the Point where this vector and long intersect.
+**To be used for intercepting the ball**
+
+**public Point intersectLat(Vector latitude)**
+Given a horizontal vector latitude this method returns the Point where this vector and latitude intersect.
