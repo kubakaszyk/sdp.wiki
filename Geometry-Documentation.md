@@ -67,3 +67,6 @@ Given a perpendicular vector long this method returns the Point where this vecto
 
 **public Point intersectLat(Vector latitude)**
 Given a horizontal vector latitude this method returns the Point where this vector and latitude intersect.
+
+**public static double innerAngle(Vector v1 , Vector v2)**
+Is a static method that calculates the inner (<PI) angle between two vectors.
