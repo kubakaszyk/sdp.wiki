@@ -69,4 +69,30 @@ Given a perpendicular vector long this method returns the Point where this vecto
 Given a horizontal vector latitude this method returns the Point where this vector and latitude intersect.
 
 **public static double innerAngle(Vector v1 , Vector v2)**
+
 Is a static method that calculates the inner (<PI) angle between two vectors.
+
+***
+
+Further to the **Point** and **Vector** Objects the geometry package also includes a number of helper classes for added functionality.
+
+***
+
+The **Angle** class is a library of helper methods for angle conversions to help with trigonometric calculations.
+
+**public static double toRange2PI(double angle)**
+Brings an angle to the range [0,2*Pi). 
+
+**public static double toRangePI(double angle)**
+Brings an angle to the range [0,Pi). It returns the supplementary angle of the input if its in the range [Pi,2*Pi)
+
+**public static double toRangeMinusPI(double angle)**
+Brings an angle to the range [-Pi,Pi)
+
+**public static double to255(double angle)**
+Converts an angle to a 256 degree circle for use in bitwise operations.
+
+**public static boolean sameAngle(double a1, double a2)**
+Checks that 2 angles are equals when in the same range, i.e if the have the same trigonometric values.
+
+
