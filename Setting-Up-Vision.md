@@ -13,3 +13,7 @@ Before running vision, create a directory named 'constants' in the root director
 Vision only searches for plate pixels within a certain distance of the plate pixels on the previous frame, which can make initial calibration a little bit difficult. Play with the thresholds to find the plates. Try increasing the minimum 'value' slider to just above 64 which gives me:
 
 ![](http://i.imgur.com/ncEo4nQ.png)
+
+Then, increase the minimum 'saturation' slider to stop it detecting the white edges:
+
+![](http://i.imgur.com/7v03TEB.png)
