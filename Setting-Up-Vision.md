@@ -37,3 +37,5 @@ Now, it's stopped detecting the edge, but it isn't getting the plates all that w
 5. Find the ball using red and green values.
 
 6. Finally, save your configuration by clicking 'Save thresholds' on the 'general settings' tab. Next time you run vision, it should remember your settings and be much faster to set up!
+
+Next time you run, if it doesn't work straight away, run quickly through these points to check each thing is working. It's probably a problem with detecting the plates. I hope this helps!
