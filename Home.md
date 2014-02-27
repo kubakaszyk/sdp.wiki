@@ -27,6 +27,8 @@ Timesheet is currently on Google Drive at [this](https://docs.google.com/spreads
 
 [Detailed size of the pitch] (https://github.com/kubakaszyk/sdp/wiki/detailed-size-of-the-pitch)
 
+[Geometry Package Documentation] (https://github.com/kubakaszyk/sdp/wiki/Geometry-Documentation)
+
 ### Design/Progress
 
 ***
